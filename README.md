@@ -44,13 +44,67 @@
 
 ---
 
-## 🚀 Things I'm Building
+## 🚀 Project Directory
 
-| Project | What it is | Technologies |
-|---|---|---|
-| 🏥 **Patient Management System** | Patient registration, doctor management, appointments, and feedback. | Java · JSP · Oracle · Tomcat |
-| 🎓 **Unified School Management System** | An education management system for academic and administrative workflows. | Java · Spring Boot · SQL |
-| 🎮 **Godot Game Projects** | Exploring game mechanics and local multiplayer game experiences. | Godot · GDScript |
+### 🏥 [Hospital Appointment System](https://github.com/rafizaman-jsp/My-App)
+
+An Expo and React Native application for patients, doctors, and administrators. It supports registration and login, doctor availability, appointment booking and rescheduling, feedback, password changes, and administrator management.
+
+- **Stack:** Expo · React Native · TypeScript · Java · Oracle Database · JDK HTTP Server
+- **Key areas:** Role-based access, appointment slots, PBKDF2 password hashing, and Oracle-backed data
+- **Backend:** Java API server using an Oracle JDBC connection
+
+### 🏥 [CMS v2.0 — Clinic Management System](https://github.com/rafizaman-jsp/CMS_V2.0)
+
+A full clinic management application that includes patient and doctor panels, appointments, prescriptions, administrator workflows, feedback, and password management.
+
+- **Stack:** Java · JSP · CSS · JavaScript · Oracle Database
+- **Key areas:** Patient registration, doctor management, appointment scheduling, prescriptions, and admin dashboards
+- **Status:** Updated and expanded university project
+
+### 🎓 [UMSC — Unified School Management System](https://github.com/rafizaman-jsp/UMSC)
+
+A school administration platform with role-based workflows for super administrators, institution administrators, teachers, accountants, registrars, students, and guardians.
+
+- **Stack:** Java · JavaScript · TypeScript · PostgreSQL · JDK HTTP Server
+- **Key areas:** Admissions, attendance, examinations and results, fees, payroll, expenses, guardians, student records, and reporting
+- **Current focus:** A 2026 NCTB curriculum demo, weekly routine generation, backend parity, and production readiness
+
+### 🛒 [Order Desk](https://github.com/rafizaman-jsp/RimonOCR)
+
+A small order and return management application with print-ready invoices. It uses local JSON files during development and PostgreSQL in production.
+
+- **Stack:** Node.js · JavaScript · HTML · CSS · PostgreSQL
+- **Key areas:** Orders, returns, administrator authentication, invoices, and print/PDF output
+- **Database:** Schema-based PostgreSQL storage with local JSON fallback
+
+### 🎓 [IDP1 — University Project](https://github.com/rafizaman-jsp/IDP1)
+
+The earlier university project that formed the foundation for the expanded clinic management work.
+
+- **Stack:** Java · JSP · CSS · JavaScript
+- **Focus:** Practicing full-stack application structure and database-backed user workflows
+
+### 👥 [Employee Management Lab](https://github.com/rafizaman-jsp/Lab_EmployeeManagement)
+
+A Java lab project for exploring employee-management concepts and basic web application features.
+
+- **Stack:** Java · HTML · CSS
+- **Type:** University/lab exercise
+
+### 🧪 [Hospital Web Prototype](https://github.com/rafizaman-jsp/Test)
+
+A static hospital-themed web prototype with JavaScript navigation and hospital/healthcare interface elements.
+
+- **Stack:** HTML · CSS · JavaScript
+- **Type:** UI and frontend prototype
+
+### 🌐 [Personal Portfolio](https://github.com/rafizaman-jsp/rafizaman-jsp.github.io)
+
+My public portfolio website: [rafizaman-jsp.github.io](https://rafizaman-jsp.github.io/)
+
+- **Stack:** HTML · CSS · JavaScript
+- **Purpose:** Presents my profile, projects, interests, and contact information
 
 ## 🔭 Currently Exploring
 
